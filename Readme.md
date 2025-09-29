@@ -50,8 +50,6 @@ FRONTEND_URL = 'localhost:5000'
 
 ```bash
 npm start
-# or
-yarn start
 ```
 
 ---
@@ -70,7 +68,7 @@ Send a POST request to `localhost:5000/api/create-url` with the JSON payload:
 
 ### Accessing a Short URL
 
-Navigate to `http://localhost:3000/{code}` in your browser. The service will redirect you to the original URL.
+Navigate to `http://localhost:5000/{shortCode}` in your browser. The service will redirect you to the original URL.
 
 ### API Endpoints
 
